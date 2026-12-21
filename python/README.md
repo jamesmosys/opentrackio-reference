@@ -1,16 +1,15 @@
-#Documentation for opentrackIO_parser.py
+# OpenTrackIO Python reference
 
 This python reference code is for parsing "sample" JSON in OpenTrackIO format. User API is in the methods of the class "OpenTrackIOProtocol" and includes methods for getting and scaling values to user-preferred units.
 
-This code works with Python 3.11 and above
+This code works with Python 3.11 and above. Dependencies are listed in `pyproject.toml`; `uv run` installs them automatically.
 
 Example:
 ```
-export PYTHONPATH=src/main/python
-python3 src/tools/python/generate_opentrackio_schema.py > opentrackio_schema.json
-python3 src/tools/python/generate_complete_static_example.py > opentrackio_complete_static_sample.json
+curl -L https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/schema.json -o opentrackio_schema.json
+curl -L https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/examples/complete_static_example.json -o opentrackio_complete_static_sample.json
 
-python3 opentrackio_parser.py --file=opentrackio_complete_static_sample.json --schema=opentrackio_schema.json 
+uv run opentrackio_parser.py --file=opentrackio_complete_static_sample.json --schema=opentrackio_schema.json 
 
 Reading OpenTrackIO schema file: opentrackio_schema.json
 Reading OpenTrackIO sample file: opentrackio_complete_static_sample.json

@@ -4,8 +4,9 @@
 #
 # Reference code for receiving and decoding OpenTrackIO data
 #
-# SPDX-License-Identifier: BSD-3-Clause
-# Copyright Contributors to the SMTPE RIS OSVP Metadata Project
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Mo-Sys Solutions
+# Portions Copyright Contributors to the SMPTE RIS OSVP Metadata Project, BSD-3-Clause (see NOTICE)
 
 import argparse
 import os
@@ -56,11 +57,11 @@ class OpenTrackIOArgumentParser:
                     print(f'Error reading schema file: {e}.')
                     exit(-1)
             else:
-                print(f'Schema file not found: {args.schema}. Attempting to download from opentrackio.org')
+                print(f'Schema file not found: {args.schema}. Attempting to download from ris-pub.smpte.org')
                 try:
-                    with urllib.request.urlopen('https://www.opentrackio.org/schema.json') as response:
+                    with urllib.request.urlopen('https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/schema.json') as response:
                         schematext = response.read().decode('utf-8')
-                        print(f'Successfully downloaded schema from opentrackio.org')
+                        print(f'Successfully downloaded schema from ris-pub.smpte.org')
 
                         try:
                             with open(args.schema, 'w') as file_io_handler:
@@ -116,7 +117,7 @@ class OpenTrackIOArgumentParser:
 
         self._parser.add_argument('-s', '--schema',
                                   help='The schema (JSON) input file. Default: opentrackio_schema.json. '
-                                       'If not found locally, will attempt to download from opentrackio.org/schema.json',
+                                       'If not found locally, will attempt to download from ris-pub.smpte.org/ris-osvp-metadata-camdkit/schema.json',
                                   default='opentrackio_schema.json')
 
         self._parser.add_argument('-v', '--verbose',

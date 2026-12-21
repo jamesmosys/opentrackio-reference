@@ -4,8 +4,9 @@
 #
 # Reference code for encoding and sending OpenTrackIO data
 #
-# SPDX-License-Identifier: BSD-3-Clause
-# Copyright Contributors to the SMTPE RIS OSVP Metadata Project
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Mo-Sys Solutions
+# Portions Copyright Contributors to the SMPTE RIS OSVP Metadata Project, BSD-3-Clause (see NOTICE)
 
 import argparse
 import socket

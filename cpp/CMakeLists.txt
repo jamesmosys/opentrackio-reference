@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Mo-Sys Solutions
+# Portions Copyright Contributors to the SMPTE RIS OSVP Metadata Project, BSD-3-Clause (see NOTICE)
+
 cmake_minimum_required(VERSION 3.30)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)

@@ -1,4 +1,7 @@
 #!/bin/bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 Mo-Sys Solutions
+# Portions Copyright Contributors to the SMPTE RIS OSVP Metadata Project, BSD-3-Clause (see NOTICE)
 
 echo "Downloading OpenTrackIO JSON files..."
 
@@ -9,9 +12,9 @@ fi
 
 # Grab schema.
 if command -v curl > /dev/null; then
-    curl -L "https://www.opentrackio.org/schema.json" -o "opentrackio-json/schema.json"
+    curl -L "https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/schema.json" -o "opentrackio-json/schema.json"
 elif command -v wget > /dev/null; then
-    wget -O "opentrackio-json/schema.json" "https://www.opentrackio.org/schema.json"
+    wget -O "opentrackio-json/schema.json" "https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/schema.json"
 else
     echo "Error: Neither curl nor wget is installed. Please install one of them and try again."
     exit 1
@@ -20,9 +23,9 @@ echo "Downloaded schema.json"
 
 # Grab example file.
 if command -v curl > /dev/null; then
-    curl -L "https://www.opentrackio.org/examples/complete_static_example.json" -o "opentrackio-json/complete_static_example.json"
+    curl -L "https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/examples/complete_static_example.json" -o "opentrackio-json/complete_static_example.json"
 elif command -v wget > /dev/null; then
-    wget -O "opentrackio-json/complete_static_example.json" "https://www.opentrackio.org/examples/complete_static_example.json"
+    wget -O "opentrackio-json/complete_static_example.json" "https://ris-pub.smpte.org/ris-osvp-metadata-camdkit/examples/complete_static_example.json"
 fi
 echo "Downloaded complete_static_example.json"
 

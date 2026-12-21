@@ -2,8 +2,9 @@
 //
 // Library reference code for decoding opentrackIO messages
 //
-// SPDX-License-Identifier: BSD-3-Clause
-// Copyright Contributors to the SMTPE RIS OSVP Metadata Project
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 Mo-Sys Solutions
+// Portions Copyright Contributors to the SMPTE RIS OSVP Metadata Project, BSD-3-Clause (see NOTICE)
 //
 // nlohmann JSON library licensed under the MIT License, Copyright (c) 2013-2022 Niels Lohmann
 
